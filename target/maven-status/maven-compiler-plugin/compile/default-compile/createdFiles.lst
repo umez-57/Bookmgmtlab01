@@ -1,0 +1,16 @@
+com\example\bookmanagement\dto\BookResponseDTO.class
+com\example\bookmanagement\BookManagementApplication.class
+com\example\bookmanagement\controller\BookController.class
+com\example\bookmanagement\exception\DuplicateResourceException.class
+com\example\bookmanagement\exception\GlobalExceptionHandler$ErrorResponse.class
+com\example\bookmanagement\service\BookServiceImpl.class
+com\example\bookmanagement\dto\BookRequestDTO.class
+com\example\bookmanagement\exception\GlobalExceptionHandler$ValidationErrorResponse.class
+com\example\bookmanagement\config\DataLoader.class
+com\example\bookmanagement\exception\ResourceNotFoundException.class
+com\example\bookmanagement\service\BookService.class
+com\example\bookmanagement\dto\BookSearchDTO.class
+com\example\bookmanagement\dto\StockUpdateDTO.class
+com\example\bookmanagement\repository\BookRepository.class
+com\example\bookmanagement\entity\Book.class
+com\example\bookmanagement\exception\GlobalExceptionHandler.class

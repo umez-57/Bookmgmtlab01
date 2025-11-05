@@ -1,4 +1,4 @@
-# Book Management System
+# Book Management System  v.1
 
 A comprehensive Spring Boot REST API for managing books with full CRUD operations, advanced search functionality, and inventory management.
 

@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: book-management
+  labels:
+    app: book-management
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: book-management
+  template:
+    metadata:
+      labels:
+        app: book-management
+    spec:
+      containers:
+        - name: book-management
+          image: umez57/book-management:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          env:
+            - name: SPRING_PROFILES_ACTIVE
+              value: "default"
+          readinessProbe:
+            httpGet:
+              path: /api/books
+              port: 8080
+            initialDelaySeconds: 20
+            periodSeconds: 15
+          livenessProbe:
+            httpGet:
+              path: /api/books
+              port: 8080
+            initialDelaySeconds: 60
+            periodSeconds: 30
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "500m"
+              memory: "1Gi"

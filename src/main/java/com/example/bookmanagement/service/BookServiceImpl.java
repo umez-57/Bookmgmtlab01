@@ -228,8 +228,6 @@ public class BookServiceImpl implements BookService {
     @Override
     @Transactional(readOnly = true)
     public Page<Book> searchBooksByTitle(String title, Pageable pageable) {
-        // For Spring Boot 2.7, we need to create a custom method or use findAll with filtering
-        // Since our repository doesn't have the paginated version, we'll implement it differently
         List<Book> allBooks = bookRepository.findByTitleContainingIgnoreCase(title);
         int start = (int) pageable.getOffset();
         int end = Math.min((start + pageable.getPageSize()), allBooks.size());

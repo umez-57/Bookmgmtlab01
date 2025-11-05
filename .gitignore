@@ -1,0 +1,42 @@
+# Maven
+/target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot / Logs
+*.log
+*.tmp
+
+# Frontend build artifacts
+/dist/
+/build/
+/node_modules/
+
+# IDE settings
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+/.settings/
+/.classpath
+/.project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Docker / Kubernetes
+*.env
+*.local
+*/docker-compose.override.yml
+
+# Test reports / coverage
+/coverage/
+/.nyc_output
+/jacoco.exec
+/surefire-reports/
+
+# Misc
+*.swp
+*.swo
